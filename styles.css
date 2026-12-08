@@ -444,22 +444,13 @@ h1, h2, h3 {
   align-items: center;
 }
 .author-photo { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--fog2); }
-/* Swap .photo-placeholder for a real <img> when the author photo arrives. */
-.photo-placeholder {
+.author-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
   aspect-ratio: 4 / 5;
-  background: repeating-linear-gradient(135deg, var(--fog2) 0 12px, var(--fog3) 12px 24px);
-  display: grid;
-  place-items: center;
-  padding: 20px;
-}
-.photo-placeholder span {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 12px;
-  letter-spacing: .08em;
-  color: var(--ink2);
-  background: var(--surface);
-  padding: 8px 12px;
-  border-radius: 6px;
+  object-fit: cover;
+  object-position: center top;
 }
 .author h2 { font-size: clamp(32px, 4.2vw, 50px); line-height: 1.1; }
 .author-bio { margin-top: 20px; display: flex; flex-direction: column; gap: 16px; font-size: 16.5px; line-height: 1.72; color: var(--ink2); }

@@ -76,8 +76,6 @@ are from the same listing. Price `$10.10 CAD` is hardcoded in two places
 
 ## Placeholders to replace
 
-- **Author photo**: `.photo-placeholder` in the author section is a striped
-  stand-in. Swap it for a real `<img>`.
 - **Author bio**: written from public information (Ontario educator, Cedar
   North, Timmins) plus the book's premise. Have K. D. Swartz approve or
   replace it.
